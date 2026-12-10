@@ -1,7 +1,7 @@
 {
   "dealership": "Mercedes Benz Kamloops",
-  "generated_at": "2026-12-10T04:18:31",
-  "vehicle_count": 57,
+  "generated_at": "2026-12-10T04:26:51",
+  "vehicle_count": 54,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -177,15 +177,6 @@
       "condition": "new"
     },
     {
-      "name": "2026 Mercedes-Benz CLA EV 350 4MATIC Sedan with EQ Tech",
-      "vin": "W1KFJ4EB1TJ023901",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-kamloops-mirror/new/242005e5b502.html",
-      "year": 2026,
-      "make": "Mercedes-Benz",
-      "model": "CLA EV",
-      "condition": "new"
-    },
-    {
       "name": "2026 Mercedes-Benz CLE 450 4MATIC Coupe",
       "vin": "W1KMJ6BB9TF133508",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-kamloops-mirror/new/028bcc50f7a6.html",
@@ -348,15 +339,6 @@
       "condition": "new"
     },
     {
-      "name": "2026 Mercedes-Benz GLC 350e 4MATIC SUV",
-      "vin": "W1NKM5GB5TF586710",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-kamloops-mirror/new/b6ab6544bf8f.html",
-      "year": 2026,
-      "make": "Mercedes-Benz",
-      "model": "GLC",
-      "condition": "new"
-    },
-    {
       "name": "2026 Mercedes-Benz GLC 300 4MATIC SUV",
       "vin": "W1NKM4HB0TF593623",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-kamloops-mirror/new/b3c4f933e695.html",
@@ -375,15 +357,6 @@
       "condition": "new"
     },
     {
-      "name": "2026 Mercedes-Benz GLC 300 4MATIC SUV",
-      "vin": "W1NKM4HB2TF644023",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-kamloops-mirror/new/87f4a62a907c.html",
-      "year": 2026,
-      "make": "Mercedes-Benz",
-      "model": "GLC",
-      "condition": "new"
-    },
-    {
       "name": "2026 Mercedes-Benz GLE 350 4MATIC SUV",
       "vin": "4JGFB4FB4TB518976",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-kamloops-mirror/new/cf5672cf312e.html",
@@ -396,15 +369,6 @@
       "name": "2026 Mercedes-Benz GLE 350 4MATIC SUV",
       "vin": "4JGFB4FE4TB558470",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-kamloops-mirror/new/958401b4a51a.html",
-      "year": 2026,
-      "make": "Mercedes-Benz",
-      "model": "GLE",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Mercedes-Benz GLE 450 4MATIC SUV",
-      "vin": "4JGFB5KB6TB554454",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-kamloops-mirror/new/78c68f2a33ee.html",
       "year": 2026,
       "make": "Mercedes-Benz",
       "model": "GLE",
@@ -435,15 +399,6 @@
       "year": 2026,
       "make": "Mercedes-Benz",
       "model": "GLE",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Mercedes-Benz GLS 450 4MATIC SUV",
-      "vin": "4JGFF5KE1TB576103",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-kamloops-mirror/new/06cbfa54f102.html",
-      "year": 2026,
-      "make": "Mercedes-Benz",
-      "model": "GLS",
       "condition": "new"
     },
     {
@@ -516,6 +471,24 @@
       "year": 2027,
       "make": "Mercedes-Benz",
       "model": "GLC",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Mercedes-Benz GLC 300 4MATIC SUV",
+      "vin": "W1NKM4HB0VF689240",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-kamloops-mirror/new/566a988e07d6.html",
+      "year": 2027,
+      "make": "Mercedes-Benz",
+      "model": "GLC",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Mercedes-Benz GLE 350 4MATIC SUV",
+      "vin": "4JGFB7AB6VB766402",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-kamloops-mirror/new/a3476af50820.html",
+      "year": 2027,
+      "make": "Mercedes-Benz",
+      "model": "GLE",
       "condition": "new"
     }
   ]
