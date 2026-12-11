@@ -1,10 +1,19 @@
 {
   "dealership": "Mercedes Benz Kamloops",
-  "generated_at": "2026-12-10T04:26:51",
-  "vehicle_count": 54,
+  "generated_at": "2026-12-11T01:27:13",
+  "vehicle_count": 56,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "2022 Mercedes-Benz A250 4MATIC Hatch",
+      "vin": "W1K3F4HB8NJ373321",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-kamloops-mirror/used/050afcf4f3fe.html",
+      "year": 2022,
+      "make": "Mercedes-Benz",
+      "model": "A250 4MATIC Hatch",
+      "condition": "used"
+    },
     {
       "name": "2022 Mercedes-Benz GLC43 AMG 4MATIC SUV",
       "vin": "W1N0G6EB1NV376802",
@@ -12,6 +21,15 @@
       "year": 2022,
       "make": "Mercedes-Benz",
       "model": "GLC43 AMG 4MATIC SUV",
+      "condition": "used"
+    },
+    {
+      "name": "2022 Toyota Highlander Limited AWD",
+      "vin": "5TDFZRBH2NS232627",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-kamloops-mirror/used/fbc5b4c7c189.html",
+      "year": 2022,
+      "make": "Toyota",
+      "model": "Highlander",
       "condition": "used"
     },
     {
